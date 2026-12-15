@@ -1,5 +1,4 @@
 # EX3 Write a program to count the number of digits in an integer.
-## DATE: 30.10.2026
 ## AIM:
 To write a Java program to count the number of digits in an integer.
 
